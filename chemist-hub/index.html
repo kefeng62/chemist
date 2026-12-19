@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#b8b8b8">
+  <meta name="description" content="Chemist - 化学を楽しむミニゲーム集">
+  <title>Chemist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <header class="site-header">
+      <h1>Chemist</h1>
+      <p class="tagline">化学を、遊びながら。</p>
+    </header>
+
+    <section class="player-panel" aria-label="プレイヤー情報" aria-live="polite">
+      <div class="rank-mark"><span class="rank-caption">PLAYER RANK</span><strong id="player-rank">1</strong></div>
+      <div class="xp-current">
+        <div class="xp-label-line"><span>次のランクまで</span><strong id="xp-progress">0 / 1000 XP</strong></div>
+        <div class="xp-track"><span id="xp-bar"></span></div>
+      </div>
+      <div class="xp-total"><span>累計XP</span><strong id="total-xp">0</strong></div>
+    </section>
+
+    <section class="games-section" aria-labelledby="games-title">
+      <div class="section-heading">
+        <h2 id="games-title">GAMES</h2>
+        <span>SELECT A GAME</span>
+      </div>
+      <div class="game-grid">
+        <a class="game-card" href="./formula-game/index.html" aria-label="式量計算をプレイ">
+          <div class="card-topline"><span class="game-index">01</span><span class="card-arrow" aria-hidden="true">↗</span></div>
+          <h3>式量計算</h3>
+          <p class="game-description">化学式から式量をすばやく計算するゲーム。</p>
+          <div class="card-footer"><span class="mission-label">MISSION</span><span class="mission-count" data-mission="formula">-- / --</span></div>
+          <span class="card-hint">PLAY GAME</span>
+        </a>
+
+        <a class="game-card game-card-coming" href="./ionization-approximation/index.html" aria-label="電離度近似ゲーム（準備中）">
+          <div class="card-topline"><span class="game-index">02</span><span class="coming-label">COMING SOON</span></div>
+          <h3>電離度近似</h3>
+          <p class="game-description">電離度 α が小さいとき、1 − α ≈ 1 と近似できるかを見極めるゲーム。</p>
+          <div class="card-footer"><span class="mission-label">MISSION</span><span class="mission-count" data-mission="ionization">-- / --</span></div>
+          <span class="card-hint">IN DEVELOPMENT</span>
+        </a>
+      </div>
+    </section>
+    <footer class="site-footer"><span>CHEMIST</span><span>LEARN · PLAY · DISCOVER</span></footer>
+  </main>
+  <script src="shared-progress.js"></script>
+  <script src="home.js"></script>
+</body>
+</html>
